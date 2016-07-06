@@ -1,1 +1,1 @@
-* [准备](https://github.com/li-ml/UX/wiki/Home/_edit)
+* [[准备]]

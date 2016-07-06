@@ -1,1 +1,1 @@
-Welcome to the UX wiki!
+* [准备](https://github.com/li-ml/UX/wiki/Home/_edit)
